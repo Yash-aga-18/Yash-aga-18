@@ -1,16 +1,82 @@
-## Hi there 👋
+# Hi 👋, I'm Yash Agarwal  
 
-<!--
-**Yash-aga-18/Yash-aga-18** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 B.Tech CSE Student | DSA & Backend Developer | Aspiring Software Engineer  
 
-Here are some ideas to get you started:
+<p align="center">
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=26&duration=3500&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=DSA+Enthusiast;C%2B%2B+Problem+Solver;Backend+Developer;Building+Scalable+Systems" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=Yash-aga-18&label=Profile%20views&color=0e75b6&style=flat" />
+</p>
+
+---
+
+## 🚀 About Me  
+
+- 🔭 Building **Backend & System Design Projects**  
+- 🌱 Learning **Data Structures & Algorithms, Backend Development, System Design**  
+- 💡 Interested in **Scalable Systems & Software Engineering**  
+- 🏆 Ranked in **Top 30 teams in multiple hackathons**  
+- 💻 Active on **LeetCode (DSA practice)**  
+- 📫 Reach me at **yashagarwal18102005@gmail.com**  
+- ⚡ Focused on **consistency over motivation**  
+
+---
+
+## 🌐 Connect With Me  
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge\&logo=linkedin)](https://www.linkedin.com/in/yash-agarwal-637402288/)  
+[![LeetCode](https://img.shields.io/badge/LeetCode-orange?style=for-the-badge\&logo=leetcode)](https://leetcode.com/u/c5grl0W6by/)  
+[![GitHub](https://img.shields.io/badge/GitHub-black?style=for-the-badge\&logo=github)](https://github.com/Yash-aga-18)
+
+---
+
+## 🛠️ Tech Stack  
+
+<p>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="40" height="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="40" height="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" height="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="40" height="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="40" height="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="40" height="40"/>
+<img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" width="40" height="40"/>
+<img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="40" height="40"/>
+</p>
+
+---
+
+## 🧠 LeetCode Stats  
+
+<p align="center">
+<img src="https://leetcard.jacoblin.cool/c5grl0W6by?theme=dark&font=baloo&ext=heatmap" />
+</p>
+
+---
+
+## 📊 Coding Activity  
+
+<p align="center">
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Yash-aga-18&theme=tokyonight"/>
+</p>
+
+---
+
+## 🏅 Achievements  
+
+- 🥇 Top 30 in multiple hackathons  
+- 🚀 Built backend-based real-world projects  
+- 📚 Consistent DSA practice on LeetCode  
+
+---
+
+## 📈 Contribution Graph  
+
+<p align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Yash-aga-18&theme=tokyo-night"/>
+</p>
+
+---
+
+⭐ **Code • Optimize • Scale • Repeat**
