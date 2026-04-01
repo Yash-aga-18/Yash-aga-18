@@ -49,13 +49,15 @@
 
 ## 🧠 LeetCode Stats  
 
+<h3 align="center">Yash Agarwal • DSA Progress</h3>
+
 <p align="center">
 <img src="https://leetcard.jacoblin.cool/c5grl0W6by?theme=dark&font=baloo&ext=heatmap" />
 </p>
 
 ---
 
-## 📊 Coding Activity  
+## 📊 Github Activity  
 
 <p align="center">
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Yash-aga-18&theme=tokyonight"/>
@@ -65,9 +67,12 @@
 
 ## 🏅 Achievements  
 
-- 🥇 Top 30 in multiple hackathons  
-- 🚀 Built backend-based real-world projects  
-- 📚 Consistent DSA practice on LeetCode  
+- 🥇 Ranked in **Top 30 teams in multiple hackathons**  
+- 💻 Solved **150+ DSA problems on LeetCode**  
+- 🧠 Solved **100+ problems on GeeksforGeeks (GFG)**  
+- ⚡ Consistent problem-solving with strong focus on **Data Structures & Algorithms**  
+- 🚀 Built multiple **backend-focused real-world projects**  
+- 📈 Regularly practicing coding to improve **problem-solving speed & optimization skills**   
 
 ---
 
