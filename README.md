@@ -42,22 +42,50 @@
 
 ## 🛠️ Tech Stack  
 
-<p>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40"/>
-  
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/7330accdbc47e2dc0c19789a48533c4a3c50fe58/icons/tailwindcss/tailwindcss-plain-wordmark.svg" width="80"/>
+<p align="center" >
 
-<img src="https://raw.githubusercontent.com/devicons/devicon/7330accdbc47e2dc0c19789a48533c4a3c50fe58/icons/javascript/javascript-plain.svg" width="40"/>
-  
-<img src="https://raw.githubusercontent.com/devicons/devicon/7330accdbc47e2dc0c19789a48533c4a3c50fe58/icons/react/react-original.svg" width="40"/>
-<img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="40"/>
+<img class="icon" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" style="width:45px; height:45px; object-fit:contain; vertical-align:middle; margin:8px;"/>
+
+<img class="icon" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" style="width:45px; height:45px; object-fit:contain; vertical-align:middle; margin:8px;"/>
+
+
+
+<img class="icon" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" style="width:45px; height:45px; object-fit:contain; vertical-align:middle; margin:8px;"/>
+<img class="icon" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" style="width:45px; height:45px; object-fit:contain; vertical-align:middle; margin:8px;"/>
+<img class="icon" src="https://static.vecteezy.com/system/resources/previews/067/565/433/non_2x/tailwind-css-logo-rounded-free-png.png" style="width:45px; height:45px; object-fit:contain; vertical-align:middle; margin:8px;"/>
+
+
+
+<img class="icon" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg" style="width:45px; height:45px; object-fit:contain; vertical-align:middle; margin:8px;"/>  
+
+<img class="icon" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" style="width:45px; height:45px; object-fit:contain; vertical-align:middle; margin:8px;"/>
+
+<img class="icon" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg" style="width:45px; height:45px; object-fit:contain; vertical-align:middle; margin:8px;"/>
+
+<img class="icon" src="https://logowik.com/content/uploads/images/nextjs2106.logowik.com.webp" style="width:45px; height:45px; object-fit:contain; vertical-align:middle; margin:8px;"/>
+
+
+
+
+<img class="icon" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-plain-wordmark.svg" style="width:45px; height:45px; object-fit:contain; vertical-align:middle; margin:8px;"/>
+
+<!-- <img class="icon" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" style="width:45px; height:45px; object-fit:contain; vertical-align:middle; margin:8px;"/> -->
+
+<img class="icon" src="https://miro.medium.com/0*-hi_YN6201aadrIe.png" style="width:90px; height:60px; object-fit:contain; vertical-align:middle; margin:8px;"/>
+
+<img class="icon" src="https://raw.githubusercontent.com/devicons/devicon/7330accdbc47e2dc0c19789a48533c4a3c50fe58/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" style="width:45px; height:45px; object-fit:contain; vertical-align:middle; margin:8px;"/>
+
+<img class="icon" src="https://raw.githubusercontent.com/devicons/devicon/7330accdbc47e2dc0c19789a48533c4a3c50fe58/icons/googlecloud/googlecloud-original.svg" style="width:45px; height:45px; object-fit:contain; vertical-align:middle; margin:8px;"/>
+
+
+<img class="icon" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oauth/oauth-original.svg" style="width:45px; height:45px; object-fit:contain; vertical-align:middle; margin:8px;"/>
+
+
+
+
+<img class="icon" src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" style="width:45px; height:45px; object-fit:contain; vertical-align:middle; margin:8px;"/>
+
 </p>
-
----
 
 ## 🚀 Featured Projects  
 
