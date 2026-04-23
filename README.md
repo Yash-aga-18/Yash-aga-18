@@ -3,11 +3,11 @@
 ### 🚀 Backend Developer | DSA Problem Solver | Building Scalable Systems  
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=200%2B+LeetCode+Problems;Backend+Developer;System+Design+Learner;Building+Scalable+Projects" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=250%2B+LeetCode+Problems;Backend+Developer;System+Design+Learner;Building+Scalable+Projects" />
 </p>
 
 <p align="center">
-<b>200+ LeetCode • 100+ GFG • Top 30 Hackathons</b>
+<b>250+ LeetCode • 100+ GFG • Top 30 Hackathons</b>
 </p>
 
 ---
