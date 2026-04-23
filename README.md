@@ -30,9 +30,13 @@
 <a href="https://www.linkedin.com/in/yash-agarwal-637402288/" target="_blank">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
+  <br>
+  <br>
 <a href="https://leetcode.com/u/c5grl0W6by/" target="_blank">
 <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
+  <br>
+  <br>
 <a href="https://github.com/Yash-aga-18" target="_blank">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
