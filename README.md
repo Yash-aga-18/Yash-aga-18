@@ -110,7 +110,7 @@
 ## 🧠 DSA Stats  
 
 <p align="center">
-<img src="https://leetcard.jacoblin.cool/c5grl0W6by?theme=dark&font=baloo" />
+<img src="https://leetcard.jacoblin.cool/yash_agarwal18?theme=dark&font=baloo" />
 </p>
 
 ---
